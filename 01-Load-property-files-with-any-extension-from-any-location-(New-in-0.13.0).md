@@ -1,4 +1,4 @@
-To ease the use of Simple-JNDI with an existing installation where no root directory exists or just one configuration file is used or where the configuration files are spread over different locations you can now specify a list of files and/or directories to load properties from, i.e.
+To ease the use of Simple-JNDI within an existing installation where no root directory exists or just one configuration file is used or where the configuration files are spread over different locations you can now specify a list of files and/or directories to load properties from, i.e.
 
 `org.osjava.sj.root=file1.cfg:directory1/file.properties:directory2`
 
