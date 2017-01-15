@@ -6,7 +6,7 @@ Separate them by the platform specific path separator. When loading a file direc
 
 `org.osjava.sj.filenameToContext=true`
 
-Please note the extension ".cfg" in the example. When directly loading a file any extension except from .ini or .xml will be interpreted as .properties file.
+Please note the extension ".cfg" in the example. When directly loading a file any extension except for .ini or .xml will be interpreted as .properties file.
 
 So you can easily load your configuration properties and access them via JNDI from anywhere in your application. 
 
