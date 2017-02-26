@@ -7,3 +7,6 @@
 <p>
 <b>Suppress subcontext creation for file names.</b> Naming a file "default.properties" will hinder Simple-JNDI on creating a subcontext for the filename. So you could rewrite the previous example for creating the context structure through a single properties file. Rename a.properties to default.properties and "b.c.users.admin=..." to "a.b.c.users.admin=...". Again Simple-JNDI will produce the contexts "a.b.c.users" with "admin" as context object in "users".
 </p>
+<p>
+<b>Delimiter considerations.</b> All previous examples assume the default delimiter ".". When configuring "org.osjava.sj.delimiter=/" you have to replace "." by "/" in property names and lookup calls, e.g. "a/b/c/users/admin=..." and Context.lookup("a/b/c/users/admin").
+</p>
