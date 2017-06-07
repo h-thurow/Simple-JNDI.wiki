@@ -1,0 +1,20 @@
+### Usage with Spring - Inject a DataSource into beans
+
+You can use the same bean definition file in production and test. Assume this is your bean definition in production:
+
+    <bean id="dataSource" class="org.springframework.jndi.JndiObjectFactoryBean">
+        <property name="jndiName" value="java:comp/env/jdbc/DataSource"/>
+    </bean>
+    <bean id="dao" class="my.Dao">
+        <property name="dataSource" ref="dataSource" />
+    </bean>
+
+First you have to define a org.osjava.sj.root directory containing jdbc/DataSource.properties. DataSource.properties should somehow look like
+
+    type=javax.sql.DataSource
+    driver=com.sybase.jdbc3.jdbc.SybDriver
+    url=jdbc:sybase:Tds:servername:5000
+    user=user 
+    password=password
+
+To prefix "jdbc/DataSource" with "java:comp/env" set org.osjava.sj.space=java:comp/env. That's it.
