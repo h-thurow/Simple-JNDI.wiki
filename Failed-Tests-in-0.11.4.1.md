@@ -7,7 +7,6 @@ SimpleJndi
 			beanNoSetterSharedNoPresetSpace()
 			beanNoSetterSharedTwoInitialContexts()
 			destroyContextShared()
-			quotationMarks()
 			sameNamesInDifferentBranchesShared()
 			sharedContextsWithDifferentRoots()
 			sharedContextWithDataSource()
