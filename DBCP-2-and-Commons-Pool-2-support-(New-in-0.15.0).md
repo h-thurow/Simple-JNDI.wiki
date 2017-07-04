@@ -1,4 +1,4 @@
-From 0.15.0 on you can choose to use the superior DBCP 2 component for creation of a connection pool. It "provides increased performance, JMX support as well as numerous other new features compared to DBCP 1.x" (see http://commons.apache.org/proper/commons-dbcp). To make Simple-JNDI using this component instead of its own DataSource implementation and Commons DBCP 1 you have to set a new configuration parameter in jndi.properties:
+From 0.15.0 on you can choose to use the superior DBCP 2 component for creation of a connection pool. It "provides increased performance, JMX support as well as numerous other new features compared to DBCP 1.x" (see http://commons.apache.org/proper/commons-dbcp and http://commons.apache.org/proper/commons-dbcp/changes-report.html). To make Simple-JNDI using this component instead of its own DataSource implementation and Commons DBCP 1 you have to set a new configuration parameter in jndi.properties:
 
     java.naming.factory.object = "org.apache.commons.dbcp2.BasicDataSourceFactory"
 
