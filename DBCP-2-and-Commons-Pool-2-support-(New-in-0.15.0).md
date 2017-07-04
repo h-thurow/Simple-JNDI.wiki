@@ -5,9 +5,9 @@ From 0.15.0 on you can choose to use the superior DBCP 2 component for creation 
 The essential properties to configure the DataSource are:
 
     type=javax.sql.DataSource
-    driverClassName=org.gjt.mm.mysql.Driver <-- Not "driver" as with legacy commons-dbcp!
+    driverClassName=org.gjt.mm.mysql.Driver <-- Not "driver" as before!
     url=jdbc:mysql://localhost/testdb
-    username=user_name <-- Not "user" as with legacy commons-dbcp!
+    username=user_name <-- Not "user" as before!
     password=password
 
 All possible parameters can be looked up at http://grepcode.com/file/repo1.maven.org/maven2/org.apache.commons/commons-dbcp2/2.1/org/apache/commons/dbcp2/BasicDataSourceFactory.java#BasicDataSourceFactory. 
