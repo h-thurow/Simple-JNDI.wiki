@@ -14,7 +14,7 @@ All possible parameters can be looked up at http://grepcode.com/file/repo1.maven
 
 Brief explanations of these can be found at http://commons.apache.org/proper/commons-dbcp/apidocs/org/apache/commons/dbcp2/BasicDataSource.html .
 
-Note that you can not mix up commons-dbcp and commons-dbcp2 DataSources.
+Note that you can not mix up commons-dbcp with commons-dbcp2 DataSources.
 
 
 
