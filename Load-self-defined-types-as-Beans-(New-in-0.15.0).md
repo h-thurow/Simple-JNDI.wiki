@@ -25,7 +25,7 @@ You can hook into Simple-JNDI's context and object creation process by implement
         }
     }
 
-To make this factory known to Simple-JNDI set in your properties file
+To make this factory known to Simple-JNDI set in jndi.properties
 
     java.naming.factory.object = spi.objectfactories.DemoBeanFactory
 
