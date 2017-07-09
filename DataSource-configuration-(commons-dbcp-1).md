@@ -27,7 +27,7 @@ Often when using a DataSource you will want to pool the Connections the DataSour
 </pre>
 <p>Note: The pool variable used to be a boolean '<i>true</i>' variable, but now a pool name is provided. This is fully backwards compatible.
 </p>
-<p>The following parameters are used to configure DBCP:</p>
+<p>To fine tune your DataSource there are the following parameters available:</p>
 <table class="bodyTable">
       <tr class="a"><th>Param</th><th>Type</th><th>Default</th></tr>
       <tr class="b"><td>dbcpValidationQuery</td><td>String</td><td>not set</td></tr>
