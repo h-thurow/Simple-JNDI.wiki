@@ -7,9 +7,9 @@ The following shows an example of a DataSource that will be available under the 
 In root/application/ds/TestDS.properties
 
     type=javax.sql.DataSource
-    driverClassName=org.gjt.mm.mysql.Driver <-- Not "driver" as before!
+    driverClassName=org.gjt.mm.mysql.Driver
     url=jdbc:mysql://localhost/testdb
-    username=user_name <-- Not "user" as before!
+    username=user_name
     password=password
 
 The code to obtain it would be:
