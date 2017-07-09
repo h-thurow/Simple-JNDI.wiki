@@ -31,7 +31,7 @@ described at https://github.com/brettwooldridge/HikariCP/issues/928. At the time
 
 A more stable solution would be to replace HikariJNDIFactory with a subclass returning null when a NamingException is thrown and defining this subclass as HikariCP factory:
 
-    java.naming.factory.object = com.zaxxer.hikari.NullReturningHikariJNDIFactory:spi.objectfactories.DemoBeanFactory
+    java.naming.factory.object = hikari.NullReturningHikariJNDIFactory:spi.objectfactories.DemoBeanFactory
 
 See https://github.com/h-thurow/Simple-JNDI/blob/master/src/test/java/hikari/NullReturningHikariJNDIFactory.java.
 
