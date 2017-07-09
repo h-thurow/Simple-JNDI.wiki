@@ -25,7 +25,7 @@ There is a problem with HikariJNDIFactory when defining multiple factories as in
 
     java.naming.factory.object = com.zaxxer.hikari.HikariJNDIFactory:spi.objectfactories.DemoBeanFactory
 
-described at https://github.com/brettwooldridge/HikariCP/issues/928. At the time of this writing you have to list HikariJNDIFactory as the last Factory in the list. So in the preceding example swap the factories:
+described at https://github.com/brettwooldridge/HikariCP/issues/928. At the time of this writing you have to list HikariJNDIFactory as the last factory in the list. So in the preceding example swap the factories:
 
     java.naming.factory.object = spi.objectfactories.DemoBeanFactory:com.zaxxer.hikari.HikariJNDIFactory
 
