@@ -1,3 +1,9 @@
+**0.16.0**
+
++ Map Support
++ bind(Name, Object) supports now binding null according to Javadoc: "the object to bind; possibly null".
++ <a href=https://github.com/h-thurow/Simple-JNDI/issues/5>Issue #5 - Multiple datasources created when using Spring JNDI template.</a>
+
 **0.15.0**
 
 + Choose between DataSources to load: SimpleJndi's own implementation of a DataSource with legacy commons-dbcp for pooling, current commons-dbcp2 BasicDataSource or HikariCP.
