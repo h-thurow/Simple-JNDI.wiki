@@ -1,6 +1,6 @@
 **0.17.0**
 
-+ [Instantiate beans and set theirs properties](https://github.com/h-thurow/Simple-JNDI/wiki/Instantiate-beans-and-set-theirs-properties-(New-in-0.17.0))
++ [Instantiate beans and set their properties](https://github.com/h-thurow/Simple-JNDI/wiki/Instantiate-beans-and-set-theirs-properties-(New-in-0.17.0))
 
 **0.16.0**
 
