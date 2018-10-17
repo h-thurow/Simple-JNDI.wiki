@@ -19,7 +19,7 @@ The code to obtain it would be:
 
 This example uses a delimiter of '/', which must be set with the <i>org.osjava.sj.delimiter</i> property.
 
-All possible parameters can be looked up at http://grepcode.com/file/repo1.maven.org/maven2/org.apache.commons/commons-dbcp2/2.1/org/apache/commons/dbcp2/BasicDataSourceFactory.java#BasicDataSourceFactory. 
+All possible parameters can be looked up at http://commons.apache.org/proper/commons-dbcp/api-2.1/src-html/org/apache/commons/dbcp2/BasicDataSourceFactory.html. 
 
 Brief explanations of these can be found at http://commons.apache.org/proper/commons-dbcp/apidocs/org/apache/commons/dbcp2/BasicDataSource.html .
 
