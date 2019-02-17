@@ -1,4 +1,4 @@
-**0.17.0**
+**0.18.0**
 + [Load files or directories from JARs on classpath.](https://github.com/h-thurow/Simple-JNDI#setting-up-simple-jndi)
 
 **0.17.0**
