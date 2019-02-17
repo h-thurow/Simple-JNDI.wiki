@@ -1,4 +1,7 @@
 **0.17.0**
++ [Load files or directories from JARs on classpath.](https://github.com/h-thurow/Simple-JNDI#setting-up-simple-jndi)
+
+**0.17.0**
 
 + [Instantiate beans and set their properties](https://github.com/h-thurow/Simple-JNDI/wiki/Instantiate-beans-and-set-theirs-properties-(New-in-0.17.0))
 
