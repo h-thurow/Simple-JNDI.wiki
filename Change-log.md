@@ -1,3 +1,12 @@
+**0.20.0**
++ Simple JNDI jar includes OSGi metadata.
+
+**0.19.0**
++ See <a href="https://github.com/h-thurow/Simple-JNDI/issues/17">Enhancement request: system property substitution in resource files</a>.
+
+**0.18.2**
++ Declare all configuration parameters as system properties and dispense with jndi.properties file.
+
 **0.18.0**
 + [Load files or directories from JARs on classpath.](https://github.com/h-thurow/Simple-JNDI#setting-up-simple-jndi)
 
