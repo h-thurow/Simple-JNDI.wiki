@@ -13,8 +13,7 @@ You can hook into Simple-JNDI's context and object creation process by implement
         @Override
         public Object getObjectInstance(Object obj, Name name, Context nameCtx, Hashtable<?, ?> environment) throws Exception {
             Reference ref = (Reference) obj;
-            String type = (String) ref.get("type").getContent();
-            if (type.equals(DemoBean.class.getName())) {
+            if (DemoBean.class.getName().equals(ref.getClassName())) {
                 String fullName = (String) ref.get("fullName").getContent();
                 int size = Integer.valueOf((String) ref.get("size").getContent());
                 return new DemoBean(fullName, size);
