@@ -1,5 +1,5 @@
 **0.21.0**
-+ Usage of 3rd party SPI ObjectFactory implementations
++ See [Usage of 3rd party SPI ObjectFactory implementations](https://github.com/h-thurow/Simple-JNDI/wiki/Usage-of-3rd-party-SPI-ObjectFactory-implementations-(New-in-0.21.0)).
 
 **0.20.0**
 + Simple JNDI jar includes OSGi metadata.
