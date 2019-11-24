@@ -28,7 +28,7 @@ loader.load(properties, ctx);
 ```
 Elsewhere in your application lookup the objects:
 ```
-ctx = new InitialContext();
+InitialContext ctx = new InitialContext();
 
 Object demoBean1 = ctx.lookup("org/osjava/sj/myBean");
 assertEquals(DemoBean.class.getName(), demoBean1.getClass().getName());
