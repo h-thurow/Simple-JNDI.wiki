@@ -26,7 +26,7 @@ InitialContext ctx = new InitialContext();
 JndiLoader loader = new JndiLoader(ctx.getEnvironment());
 loader.load(properties, ctx);
 ```
-Elsewhere in your application lookup the objects:
+Elsewhere in your application use the objects:
 ```
 InitialContext ctx = new InitialContext();
 
