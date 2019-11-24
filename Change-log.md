@@ -1,3 +1,6 @@
+**0.21.0**
++ Usage of 3rd party SPI ObjectFactory implementations
+
 **0.20.0**
 + Simple JNDI jar includes OSGi metadata.
 
