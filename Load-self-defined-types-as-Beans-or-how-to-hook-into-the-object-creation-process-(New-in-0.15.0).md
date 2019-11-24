@@ -24,7 +24,9 @@ You can hook into Simple-JNDI's context and object creation process by implement
         }
     }
 
-To make this factory known to Simple-JNDI set in jndi.properties
+To make this factory known to Simple-JNDI there are two ways:
+
+The first one: Set in jndi.properties
 
     java.naming.factory.object = spi.objectfactories.DemoBeanFactory
 
@@ -32,7 +34,9 @@ For the use of multiple factories separate them by a colon, e.g.
 
     java.naming.factory.object = your.objectfactories.FirstObjectFactory:your.objectfactories.SecondObjectFactory
 
-The corresponding property file could look like
+For the second one see [Usage of 3rd party SPI ObjectFactory implementations (New in 0.21.0)](https://github.com/h-thurow/Simple-JNDI/wiki/Usage-of-3rd-party-SPI-ObjectFactory-implementations-(New-in-0.21.0)).
+
+When made known by the first way the corresponding property file could look like
 
     size = 186
     fullName = Holger Thurow
