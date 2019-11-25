@@ -1,7 +1,7 @@
 Thanks to [Jarrad Waterloo](https://github.com/jwaterloo) you can now not only set bean properties of type String but also of many more types. See [this bean](https://github.com/h-thurow/Simple-JNDI/blob/master/src/test/java/org/osjava/sj/BeanWithSupportedSetters.java) and [this properties file](https://github.com/h-thurow/Simple-JNDI/blob/master/src/test/resources/roots/beanWithSupportedSetters/bean.properties) for all supported types. To make this work you have to declare the bean's type and the converter to use in the properties file:
 
-    type=org.osjava.sj.BeanWithSupportedSetters
-    converter=org.osjava.sj.loader.convert.BeanConverter
+    type = org.osjava.sj.BeanWithSupportedSetters
+    converter = org.osjava.sj.loader.convert.BeanConverter
 
 What you will get is the bean with all properties set as specified:
 
