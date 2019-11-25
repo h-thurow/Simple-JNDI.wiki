@@ -11,10 +11,10 @@ You can use the same bean definition file in production and test. Assume this is
 
 First you have to define a <code>org.osjava.sj.root</code> directory containing jdbc/DataSource.properties. DataSource.properties should somehow look like
 
-    type=javax.sql.DataSource
-    driverClassName=org.gjt.mm.mysql.Driver
-    url=jdbc:mysql://localhost/testdb
-    username=user_name
-    password=password
+    type = javax.sql.DataSource
+    driverClassName = org.gjt.mm.mysql.Driver
+    url = jdbc:mysql://localhost/testdb
+    username = user_name
+    password = password
 
 To prefix "jdbc/DataSource" with "java:comp/env" set <code>org.osjava.sj.space = java:comp/env</code>. That's it.
