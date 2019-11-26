@@ -2,7 +2,7 @@ As of 0.15.0 you can choose to use the superior DBCP 2 component for creation of
 
     java.naming.factory.object = org.apache.commons.dbcp2.BasicDataSourceFactory
 
-Note that as of 0.21.0 you can declare the ObjectFactory in the file itself. See [Usage of 3rd party SPI ObjectFactory implementations (New in 0.21.0)](https://github.com/h-thurow/Simple-JNDI/wiki/Usage-of-3rd-party-SPI-ObjectFactory-implementations-(New-in-0.21.0)).
+Note that as of 0.21.0 you can register the ObjectFactory in the file itself. See [Usage of 3rd party SPI ObjectFactory implementations (New in 0.21.0)](https://github.com/h-thurow/Simple-JNDI/wiki/Usage-of-3rd-party-SPI-ObjectFactory-implementations-(New-in-0.21.0)).
 
 The following shows an example of a DataSource that will be available under the lookup key "application/ds/TestDS":
 
