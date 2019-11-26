@@ -35,3 +35,4 @@ A more stable solution would be to replace HikariJNDIFactory with a subclass ret
 
 See https://github.com/h-thurow/Simple-JNDI/blob/master/src/test/java/hikari/NullReturningHikariJNDIFactory.java.
 
+**As of 0.21.0 there is a more convenient solution for this. See [Usage of 3rd party SPI ObjectFactory implementations (New in 0.21.0)](https://github.com/h-thurow/Simple-JNDI/wiki/Usage-of-3rd-party-SPI-ObjectFactory-implementations-(New-in-0.21.0)).**
