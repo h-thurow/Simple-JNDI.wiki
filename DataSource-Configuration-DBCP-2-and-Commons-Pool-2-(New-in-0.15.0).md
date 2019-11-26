@@ -2,6 +2,8 @@ From 0.15.0 on you can choose to use the superior DBCP 2 component for creation 
 
     java.naming.factory.object = org.apache.commons.dbcp2.BasicDataSourceFactory
 
+Note that as of 0.21.0 you can declare the ObjectFactory in the file itself. See [Usage of 3rd party SPI ObjectFactory implementations (New in 0.21.0)](https://github.com/h-thurow/Simple-JNDI/wiki/Usage-of-3rd-party-SPI-ObjectFactory-implementations-(New-in-0.21.0)).
+
 The following shows an example of a DataSource that will be available under the lookup key "application/ds/TestDS":
 
 In root/application/ds/TestDS.properties
@@ -17,7 +19,7 @@ The code to obtain it would be:
       InitialContext ctxt = new InitialContext();
       DataSource ds = (DataSource) ctxt.lookup("application/ds/TestDS");
 
-This example uses a delimiter of '/', which must be set with the <i>org.osjava.sj.delimiter</i> property.
+This example uses a delimiter of '/', which must be set with the <code>org.osjava.sj.delimiter</code> property.
 
 All possible parameters can be looked up at http://commons.apache.org/proper/commons-dbcp/api-2.1/src-html/org/apache/commons/dbcp2/BasicDataSourceFactory.html. 
 
