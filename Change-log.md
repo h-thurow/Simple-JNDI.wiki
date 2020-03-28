@@ -1,3 +1,6 @@
+**0.22.0:** 
++ Object creation by SPI object factories is defered until lookup. So factories can depend on other JNDI objects.
+
 **0.21.0**
 + See [Usage of 3rd party SPI ObjectFactory implementations](https://github.com/h-thurow/Simple-JNDI/wiki/Usage-of-3rd-party-SPI-ObjectFactory-implementations-(New-in-0.21.0)).
 
