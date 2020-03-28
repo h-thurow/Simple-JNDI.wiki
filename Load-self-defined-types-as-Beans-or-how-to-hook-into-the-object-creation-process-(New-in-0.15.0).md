@@ -43,3 +43,5 @@ When made known by the first way the corresponding property file could look like
     type = spi.objectfactories.DemoBean
 
 The example is taken from https://github.com/h-thurow/Simple-JNDI/tree/master/src/test/java/spi/objectfactories .
+
+**NEW in 0.22.0:** object creation by SPI object factories is defered until lookup. So factories can depend on other JNDI objects.
