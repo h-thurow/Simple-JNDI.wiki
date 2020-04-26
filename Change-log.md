@@ -1,3 +1,6 @@
+**0.23.0:** 
++ EclipseLink support.
+
 **0.22.0:** 
 + Object creation by SPI object factories is defered until lookup. So factories can depend on other JNDI objects.
 
