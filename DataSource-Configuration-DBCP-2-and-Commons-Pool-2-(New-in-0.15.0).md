@@ -23,9 +23,9 @@ This example uses a delimiter of '/', which must be set with the <code>org.osjav
 
 All possible parameters can be looked up at
 
-http://commons.apache.org/proper/commons-dbcp/configuration.html<br>
-http://commons.apache.org/proper/commons-dbcp/api-2.1/src-html/org/apache/commons/dbcp2/BasicDataSourceFactory.html<br>
-http://commons.apache.org/proper/commons-dbcp/apidocs/org/apache/commons/dbcp2/BasicDataSource.html<br>
+[BasicDataSource Configuration Parameters](http://commons.apache.org/proper/commons-dbcp/configuration.html)<br>
+[BasicDataSourceFactory source code](http://commons.apache.org/proper/commons-dbcp/api-2.1/src-html/org/apache/commons/dbcp2/BasicDataSourceFactory.html)<br>
+[BasicDataSource source code](http://commons.apache.org/proper/commons-dbcp/apidocs/org/apache/commons/dbcp2/BasicDataSource.html)<br>
 
 Note that you can not mix up commons-dbcp with commons-dbcp2 DataSources.
 
